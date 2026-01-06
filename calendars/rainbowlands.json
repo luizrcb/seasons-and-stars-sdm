@@ -1,0 +1,147 @@
+{
+  "id": "rainbowlands",
+  "translations": {
+    "en": {
+      "label": "SDM: Rainbowlands Calendar",
+      "description": "One of the Rainbowlands calendars for UVG (Ultraviolet Grasslands) and OGA (Our Golden Age)",
+      "setting": "fantascience"
+    }
+  },
+  "year": {
+    "epoch": 0,
+    "currentYear": 1,
+    "prefix": "",
+    "suffix": "",
+    "startDay": 1
+  },
+  "months": [
+    {
+      "name": "Newfirst",
+      "abbreviation": "New",
+      "days": 31
+    },
+    {
+      "name": "Lastmonth",
+      "abbreviation": "Las",
+      "days": 30
+    },
+    {
+      "name": "Firstmonth",
+      "abbreviation": "Fir",
+      "days": 30
+    },
+    {
+      "name": "Greenmonth",
+      "abbreviation": "Gre",
+      "days": 31
+    },
+    {
+      "name": "Redmonth",
+      "abbreviation": "Red",
+      "days": 30
+    },
+    {
+      "name": "Orangemonth",
+      "abbreviation": "Ora",
+      "days": 30
+    },
+    {
+      "name": "Yellowmonth",
+      "abbreviation": "Yel",
+      "days": 31
+    },
+    {
+      "name": "Oldsecond",
+      "abbreviation": "Old",
+      "days": 30
+    },
+    {
+      "name": "Unity",
+      "abbreviation": "Uni",
+      "days": 30
+    },
+    {
+      "name": "Violetmonth",
+      "abbreviation": "Vio",
+      "days": 31
+    },
+    {
+      "name": "Snowbringer",
+      "abbreviation": "Sno",
+      "days": 30
+    },
+    {
+      "name": "Deadwinter",
+      "abbreviation": "Dwi",
+      "days": 30
+    }
+  ],
+  "weekdays": [
+    {
+      "name": "Monday",
+      "abbreviation": "Mon"
+    },
+    {
+      "name": "Tuesday",
+      "abbreviation": "Tue"
+    },
+    {
+      "name": "Wednesday",
+      "abbreviation": "Wed"
+    },
+    {
+      "name": "Thursday",
+      "abbreviation": "Thu"
+    },
+    {
+      "name": "Friday",
+      "abbreviation": "Fri"
+    },
+    {
+      "name": "Saturday",
+      "abbreviation": "Sat"
+    },
+    {
+      "name": "Sunday",
+      "abbreviation": "Sun"
+    }
+  ],
+  "seasons": [
+    {
+      "name": "Winter",
+      "startMonth": 12,
+      "endMonth": 2,
+      "icon": "winter"
+    },
+    {
+      "name": "Spring",
+      "startMonth": 3,
+      "endMonth": 5,
+      "icon": "spring"
+    },
+    {
+      "name": "Summer",
+      "startMonth": 6,
+      "endMonth": 8,
+      "icon": "summer"
+    },
+    {
+      "name": "Autumn",
+      "startMonth": 9,
+      "endMonth": 11,
+      "icon": "fall"
+    }
+  ],
+  "leapYear": {
+    "rule": "none"
+  },
+  "intercalary": [],
+  "time": {
+    "hoursInDay": 24,
+    "minutesInHour": 60,
+    "secondsInMinute": 60
+  },
+  "sources": [
+    "https://docs.google.com/spreadsheets/d/1OLNQQKGfT820PRa3Vh4JSz6dcQqH0XZtqDbeEe67eB0/edit?gid=0#gid=0"
+  ]
+}

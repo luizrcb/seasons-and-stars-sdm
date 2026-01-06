@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rayners/fvtt-seasons-and-stars/refs/heads/main/shared/schemas/calendar-collection-v1.0.0.json",
+  "name": "SDM: Rainbowlands Calendar",
+  "description": "Custom Calendars for UVG (Ultraviolet Grasslands) and OGA (Our Golden Age)",
+  "version": "1.0.0",
+  "author": "Luber",
+  "calendars": [
+    {
+      "id": "rainbowlands",
+      "name": "Rainbowlands Calendar (UVG)",
+      "description": "A custom calendar for the Rainbowlands",
+      "file": "rainbowlands.json",
+      "preview": "Wednesday, 2nd Greenmonth 3",
+      "tags": ["uvg", "rainbowlands", "fantascience"],
+      "author": "Luber"
+    }
+  ]
+}
