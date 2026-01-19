@@ -1,10 +1,10 @@
 {
-  "id": "rainbowlands",
+  "id": "rainbowlands-en",
   "translations": {
     "en": {
       "label": "SDM: Rainbowlands Calendar",
       "description": "One of the Rainbowlands calendars for UVG (Ultraviolet Grasslands) and OGA (Our Golden Age)",
-      "setting": "fantascience"
+      "setting": "UVG, fantascience"
     }
   },
   "year": {

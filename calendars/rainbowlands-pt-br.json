@@ -1,0 +1,147 @@
+{
+  "id": "rainbowlands-pt-br",
+  "translations": {
+    "en": {
+      "label": "SDM: Calendário Arcoirense (português Brasileiro)",
+      "description": "Um dos calendários das Terras Arco-Íris para UVG (Pradarias Ultravioletas) e OGA (Our Golden Age)",
+      "setting": "UVG, fantasciência"
+    }
+  },
+  "year": {
+    "epoch": 0,
+    "currentYear": 1,
+    "prefix": "",
+    "suffix": "",
+    "startDay": 1
+  },
+  "months": [
+    {
+      "name": "Primus",
+      "abbreviation": "Pmu",
+      "days": 31
+    },
+    {
+      "name": "Últimês",
+      "abbreviation": "Ult",
+      "days": 30
+    },
+    {
+      "name": "Primês",
+      "abbreviation": "Pme",
+      "days": 30
+    },
+    {
+      "name": "Verdemês",
+      "abbreviation": "Vrd",
+      "days": 31
+    },
+    {
+      "name": "Vermelhomês",
+      "abbreviation": "Vrm",
+      "days": 30
+    },
+    {
+      "name": "Laranjamês",
+      "abbreviation": "Lar",
+      "days": 30
+    },
+    {
+      "name": "Amarelomês",
+      "abbreviation": "Ama",
+      "days": 31
+    },
+    {
+      "name": "Segundovelho",
+      "abbreviation": "Sgv",
+      "days": 30
+    },
+    {
+      "name": "União",
+      "abbreviation": "Uni",
+      "days": 30
+    },
+    {
+      "name": "Roxomês",
+      "abbreviation": "Rox",
+      "days": 31
+    },
+    {
+      "name": "Trazneve",
+      "abbreviation": "Trz",
+      "days": 30
+    },
+    {
+      "name": "Invermorto",
+      "abbreviation": "Inv",
+      "days": 30
+    }
+  ],
+  "weekdays": [
+    {
+      "name": "Segunda-feira",
+      "abbreviation": "Seg"
+    },
+    {
+      "name": "Terça-feira",
+      "abbreviation": "Ter"
+    },
+    {
+      "name": "Quarta-feira",
+      "abbreviation": "Qua"
+    },
+    {
+      "name": "Quinta-feira",
+      "abbreviation": "Qui"
+    },
+    {
+      "name": "Sexta-feira",
+      "abbreviation": "Sex"
+    },
+    {
+      "name": "Sábado",
+      "abbreviation": "Sab"
+    },
+    {
+      "name": "Domingo",
+      "abbreviation": "Dom"
+    }
+  ],
+  "seasons": [
+    {
+      "name": "Inverno",
+      "startMonth": 12,
+      "endMonth": 2,
+      "icon": "winter"
+    },
+    {
+      "name": "Primavera",
+      "startMonth": 3,
+      "endMonth": 5,
+      "icon": "spring"
+    },
+    {
+      "name": "Verão",
+      "startMonth": 6,
+      "endMonth": 8,
+      "icon": "summer"
+    },
+    {
+      "name": "Outono",
+      "startMonth": 9,
+      "endMonth": 11,
+      "icon": "fall"
+    }
+  ],
+  "leapYear": {
+    "rule": "none"
+  },
+  "intercalary": [],
+  "time": {
+    "hoursInDay": 24,
+    "minutesInHour": 60,
+    "secondsInMinute": 60
+  },
+  "sources": [
+    "https://docs.google.com/spreadsheets/d/1OLNQQKGfT820PRa3Vh4JSz6dcQqH0XZtqDbeEe67eB0/edit?gid=0#gid=0"
+  ]
+}
